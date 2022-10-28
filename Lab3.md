@@ -33,7 +33,7 @@ App URL: https://tvoe.ru/
 
 1. Нажать на понравившуюся одежду.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/473556ac-d323-422f-a9ed-2b8c8ffcbef8/Untitled.png)
+![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F473556ac-d323-422f-a9ed-2b8c8ffcbef8%2FUntitled.png?table=block&id=2c572711-29ec-4b8d-a96f-4ab71aefc5a8&spaceId=137e2780-1203-4978-9268-578dc0751881&width=1950&userId=&cache=v2)
 
 1. Нажать на фотографию с синей курткой.
 
