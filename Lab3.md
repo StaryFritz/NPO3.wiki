@@ -10,10 +10,10 @@ App URL: https://tvoe.ru/
 1. Зайти на сайт [https://tvoe.ru/](https://tvoe.ru/).
 
 ![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fc1920fa4-7e76-4611-82aa-525b47da6f34%2FUntitled.png?table=block&id=f31c55ca-659f-4416-bc25-0c047d70e0a8&spaceId=137e2780-1203-4978-9268-578dc0751881&width=2000&userId=&cache=v2)
-1. В правом верхнем углу нажать на иконку лупы.
+2. В правом верхнем углу нажать на иконку лупы.
 
 ![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F08fe7fd5-070a-4fde-95f7-5d33d20cca4f%2FUntitled.png?table=block&id=b3062ea3-f3ab-40a8-b3f4-a54abd9f623d&spaceId=137e2780-1203-4978-9268-578dc0751881&width=1950&userId=&cache=v2)
-1. Ввести слово “Футболка” и нажмите ввод или кнопку “Найти”.
+3. Ввести слово “Футболка” и нажмите ввод или кнопку “Найти”.
 
 ![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F9224af0b-bd2b-4d19-8308-ad1d57c41c25%2FUntitled.png?table=block&id=cec089e7-d829-4d3f-ad15-1899d681b93f&spaceId=137e2780-1203-4978-9268-578dc0751881&width=1950&userId=&cache=v2)
 
@@ -31,11 +31,11 @@ App URL: https://tvoe.ru/
 
 ![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fd4ce765e-bd9b-4f25-a79f-09cf57238d10%2FUntitled.png?table=block&id=54bb76b5-9718-45db-b062-f4dbb50ab37b&spaceId=137e2780-1203-4978-9268-578dc0751881&width=1950&userId=&cache=v2)
 
-1. Нажать на понравившуюся одежду.
+2. Нажать на понравившуюся одежду.
 
 ![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F473556ac-d323-422f-a9ed-2b8c8ffcbef8%2FUntitled.png?table=block&id=2c572711-29ec-4b8d-a96f-4ab71aefc5a8&spaceId=137e2780-1203-4978-9268-578dc0751881&width=1950&userId=&cache=v2)
 
-1. Нажать на фотографию с синей курткой.
+3. Нажать на фотографию с синей курткой.
 
 ![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Ffb29fcbc-77f9-4ad6-8c4b-023a8a3a0bc4%2FUntitled.png?table=block&id=f67b4886-d1f7-4865-a231-5ba9cb50ab17&spaceId=137e2780-1203-4978-9268-578dc0751881&width=1950&userId=&cache=v2)
 
