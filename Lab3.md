@@ -1,9 +1,9 @@
-![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F1e147161-5026-4e64-b3bf-a567fb017ad2%2FUntitled.png?table=block&id=711867ba-d71a-4f8f-85d7-2bcb56a7e7b7&spaceId=137e2780-1203-4978-9268-578dc0751881&width=2000&userId=&cache=v2)# 3 лаба
+# 3 лаба
 
 **Тестирование сайта интернет-магазина ТВОЕ**
 
 App URL: https://tvoe.ru/
-
+https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F1e147161-5026-4e64-b3bf-a567fb017ad2%2FUntitled.png?table=block&id=711867ba-d71a-4f8f-85d7-2bcb56a7e7b7&spaceId=137e2780-1203-4978-9268-578dc0751881&width=2000&userId=&cache=v2
 **Тест-кейс № 1.** Поиск товара.
 
 **Шаги**
