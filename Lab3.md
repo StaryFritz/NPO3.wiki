@@ -32,11 +32,11 @@ App URL: https://tvoe.ru/
 
 ![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fd4ce765e-bd9b-4f25-a79f-09cf57238d10%2FUntitled.png?table=block&id=54bb76b5-9718-45db-b062-f4dbb50ab37b&spaceId=137e2780-1203-4978-9268-578dc0751881&width=1950&userId=&cache=v2)
 
-2. Нажать на понравившуюся одежду.
+2. Нажать на фото товара "Клетчатая куртка-рубашка".
 
 ![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F473556ac-d323-422f-a9ed-2b8c8ffcbef8%2FUntitled.png?table=block&id=2c572711-29ec-4b8d-a96f-4ab71aefc5a8&spaceId=137e2780-1203-4978-9268-578dc0751881&width=1950&userId=&cache=v2)
 
-3. Нажать на фотографию с синей курткой.
+3. Нажать на фотографию с товаром синего цвета.
 
 ![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Ffb29fcbc-77f9-4ad6-8c4b-023a8a3a0bc4%2FUntitled.png?table=block&id=f67b4886-d1f7-4865-a231-5ba9cb50ab17&spaceId=137e2780-1203-4978-9268-578dc0751881&width=1950&userId=&cache=v2)
 
@@ -50,25 +50,23 @@ App URL: https://tvoe.ru/
 
 **Шаги**
 
-1. Нажать на фото понравившегося вам товара.
+1. Нажать на фото "Худи с принтом Наруто".
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/606a9e6b-bd94-4d7c-a424-27993f4ea6d2/Untitled.png)
+![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F606a9e6b-bd94-4d7c-a424-27993f4ea6d2%2FUntitled.png?table=block&id=a02f8751-04d0-4315-ab19-b6cbc4078a6f&spaceId=137e2780-1203-4978-9268-578dc0751881&width=2000&userId=&cache=v2)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/606a9e6b-bd94-4d7c-a424-27993f4ea6d2/Untitled.png)
+2. Выбрать размер и нажать кнопку “В корзину”
 
-1. Выбрать размер и нажать кнопку “В корзину”
+![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fc6c1925e-d806-4173-a0c1-8a2067883309%2FUntitled.png?table=block&id=a272fb6a-72f8-4ce2-b125-7bb476271f22&spaceId=137e2780-1203-4978-9268-578dc0751881&width=1080&userId=&cache=v2)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c6c1925e-d806-4173-a0c1-8a2067883309/Untitled.png)
+3. Нажать кнопку “Оформить заказ”
 
-1. Нажать кнопку “Оформить заказ”
-
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/64b7e9f7-9f78-4128-a203-71b283a60bc1/Untitled.png)
+![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F64b7e9f7-9f78-4128-a203-71b283a60bc1%2FUntitled.png?table=block&id=75def341-0d30-4a31-83b3-3c1592e02efe&spaceId=137e2780-1203-4978-9268-578dc0751881&width=990&userId=&cache=v2)
 
 **Ожидаемый результат**
 
 Товар добавлен в корзину
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3e072300-e07b-43fa-bcac-f72f10699b5a/Untitled.png)
+![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F3e072300-e07b-43fa-bcac-f72f10699b5a%2FUntitled.png?table=block&id=e01e4345-917b-4e16-a1de-91708acaaadb&spaceId=137e2780-1203-4978-9268-578dc0751881&width=2000&userId=&cache=v2)
 
 **Тест-кейс № 4.** Удаление товара из корзины.
 
