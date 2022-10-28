@@ -77,7 +77,7 @@ App URL: https://tvoe.ru/
 
 ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e26e1dda-b953-4254-b990-edbc9a8d832e/Untitled.png)
 
-1. Нажать на крестик справа от товара
+2. Нажать на крестик справа от товара
 
 ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/fc842e12-ca50-43bd-92fa-5690182c8902/Untitled.png)
 
@@ -93,7 +93,7 @@ App URL: https://tvoe.ru/
 
 ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/2a04f530-1156-4f37-a132-19888d384900/Untitled.png)
 
-1. Нажать на кнопку “Очистить корзину”
+2. Нажать на кнопку “Очистить корзину”
 
 ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b71a503a-cd5a-4638-acb2-cd2eeefc2027/Untitled.png)
 
@@ -109,17 +109,17 @@ App URL: https://tvoe.ru/
 
 1. Нажать на кнопку “Мужчинам”
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/60c5cd17-fcd1-41b7-b438-0029608e1d84/Untitled.png)
+![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F60c5cd17-fcd1-41b7-b438-0029608e1d84%2FUntitled.png?table=block&id=02cf6382-d79a-451d-bac7-8419902f7452&spaceId=137e2780-1203-4978-9268-578dc0751881&width=2000&userId=&cache=v2)
 
-1. Выбрать фильтры
+2. Выбрать фильтры
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f6bebbf9-6aa3-419f-b3af-d70bfe71a369/Untitled.png)
+![](https://user-images.githubusercontent.com/53791902/198555357-70b8fa00-6920-49ba-b0bf-889e6f1847d2.png)
 
 **Ожидаемый результат**
 
 Отображены товары соответствующие выбранным фильтрам
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1fcca1fb-6899-49e6-a9bc-70700bd6157d/Untitled.png)
+![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F1fcca1fb-6899-49e6-a9bc-70700bd6157d%2FUntitled.png?table=block&id=d5c774bd-9dd1-433a-a6b3-87f197a98392&spaceId=137e2780-1203-4978-9268-578dc0751881&width=2000&userId=&cache=v2)
 
 **Тест-кейс № 7.** Поиск ближайшего магазина.
 
@@ -127,7 +127,7 @@ App URL: https://tvoe.ru/
 
 ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/729e18bc-562e-4525-8019-56d7263d4fe5/Untitled.png)
 
-1. Нажать на кнопку “Выбрать регион” и выбрать необходимый
+2. Нажать на кнопку “Выбрать регион” и выбрать необходимый
 
 ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/bbb8e2bc-b0d4-4ac8-9de1-c51a9d874935/Untitled.png)
 
@@ -149,7 +149,7 @@ App URL: https://tvoe.ru/
 
 ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/411f29fe-30fb-4f4a-bd0d-def6a680efde/Untitled.png)
 
-1. Нажимаем на кнопки “+” или “-”, чтобы изменить количество заказываемых товаров
+2. Нажимаем на кнопки “+” или “-”, чтобы изменить количество заказываемых товаров
 
 ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/2f529662-1c4d-4925-8224-e31d0fecd305/Untitled.png)
 
@@ -167,7 +167,7 @@ App URL: https://tvoe.ru/
 
 ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/7a059057-39f7-4710-8527-3b82ff0bff64/Untitled.png)
 
-1. Нажимаем на кнопку с необходимым размером
+2. Нажимаем на кнопку с необходимым размером
 
 ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3c5ad399-9d98-42d8-a067-7d08e3b28205/Untitled.png)
 
