@@ -75,33 +75,33 @@ App URL: https://tvoe.ru/
 
 1. Навести курсор на иконку корзины
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e26e1dda-b953-4254-b990-edbc9a8d832e/Untitled.png)
+![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fe26e1dda-b953-4254-b990-edbc9a8d832e%2FUntitled.png?table=block&id=e360323f-b33d-45c3-a942-1fcd25f400ef&spaceId=137e2780-1203-4978-9268-578dc0751881&width=2000&userId=&cache=v2)
 
 2. Нажать на крестик справа от товара
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/fc842e12-ca50-43bd-92fa-5690182c8902/Untitled.png)
+![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Ffc842e12-ca50-43bd-92fa-5690182c8902%2FUntitled.png?table=block&id=2d1d0191-2b01-4acf-8e20-0e772c844bd0&spaceId=137e2780-1203-4978-9268-578dc0751881&width=2000&userId=&cache=v2)
 
 **Ожидаемый результат**
 
 Товар удален из корзины
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/9a5eae01-8bc1-4c67-9289-b9ae8977aa88/Untitled.png)
+![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F9a5eae01-8bc1-4c67-9289-b9ae8977aa88%2FUntitled.png?table=block&id=4edbefc8-6dba-4ea7-9900-00c8a3f9363d&spaceId=137e2780-1203-4978-9268-578dc0751881&width=1400&userId=&cache=v2)
 
 **Тест-кейс № 5.** Очистка корзины.
 
 1. Навести курсор на иконку корзины
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/2a04f530-1156-4f37-a132-19888d384900/Untitled.png)
+![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F2a04f530-1156-4f37-a132-19888d384900%2FUntitled.png?table=block&id=866709a9-6b94-41b8-b711-884ee28e635e&spaceId=137e2780-1203-4978-9268-578dc0751881&width=2000&userId=&cache=v2)
 
 2. Нажать на кнопку “Очистить корзину”
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b71a503a-cd5a-4638-acb2-cd2eeefc2027/Untitled.png)
+![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fb71a503a-cd5a-4638-acb2-cd2eeefc2027%2FUntitled.png?table=block&id=aeef4447-670f-4d4e-ad6d-28ccf4b75a47&spaceId=137e2780-1203-4978-9268-578dc0751881&width=1400&userId=&cache=v2)
 
 **Ожидаемый результат**
 
 Корзина очищена
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e86a8938-9201-4168-a616-98f64f15338e/Untitled.png)
+![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fe86a8938-9201-4168-a616-98f64f15338e%2FUntitled.png?table=block&id=b6f19a96-3559-4200-9e60-8261dd5def62&spaceId=137e2780-1203-4978-9268-578dc0751881&width=1400&userId=&cache=v2)
 
 **Тест-кейс № 6.** Фильтрация товаров.
 
@@ -113,7 +113,7 @@ App URL: https://tvoe.ru/
 
 2. Выбрать фильтры
 
-![](https://user-images.githubusercontent.com/53791902/198555357-70b8fa00-6920-49ba-b0bf-889e6f1847d2.png)
+![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Ff6bebbf9-6aa3-419f-b3af-d70bfe71a369%2FUntitled.png?table=block&id=72ee705c-6735-4520-a899-b1af7e950d10&spaceId=137e2780-1203-4978-9268-578dc0751881&width=1980&userId=&cache=v2)
 
 **Ожидаемый результат**
 
@@ -125,21 +125,21 @@ App URL: https://tvoe.ru/
 
 1. Пролистать вниз и нажать на кнопку “Магазины”
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/729e18bc-562e-4525-8019-56d7263d4fe5/Untitled.png)
+![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F729e18bc-562e-4525-8019-56d7263d4fe5%2FUntitled.png?table=block&id=3ffc9f5c-c6b0-41d8-94ce-1ab97a4fdabc&spaceId=137e2780-1203-4978-9268-578dc0751881&width=760&userId=&cache=v2)
 
 2. Нажать на кнопку “Выбрать регион” и выбрать необходимый
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/bbb8e2bc-b0d4-4ac8-9de1-c51a9d874935/Untitled.png)
+![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fbbb8e2bc-b0d4-4ac8-9de1-c51a9d874935%2FUntitled.png?table=block&id=9e6006e7-c877-47db-903b-503779ba76c4&spaceId=137e2780-1203-4978-9268-578dc0751881&width=850&userId=&cache=v2)
 
-1. Нажать на кнопку “Выбрать город” и выбрать необходимый
+3. Нажать на кнопку “Выбрать город” и выбрать необходимый
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/077e0280-bd95-4c21-a00e-2be1fe2fd558/Untitled.png)
+![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F077e0280-bd95-4c21-a00e-2be1fe2fd558%2FUntitled.png?table=block&id=77ee086b-6b7c-4ec8-8ea9-948aa6d3a68f&spaceId=137e2780-1203-4978-9268-578dc0751881&width=840&userId=&cache=v2)
 
 **Ожидаемый результат**
 
 Отображение на карте магазина, находящегося в запрошенном месте
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/9059fd43-4a74-4f05-999d-31fcaf6bb856/Untitled.png)
+![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F9059fd43-4a74-4f05-999d-31fcaf6bb856%2FUntitled.png?table=block&id=8c2180af-5a73-424a-a95f-5534e4791806&spaceId=137e2780-1203-4978-9268-578dc0751881&width=2000&userId=&cache=v2)
 
 **Тест-кейс № 8.** Выбор количества товара.
 
@@ -147,17 +147,17 @@ App URL: https://tvoe.ru/
 
 1. Нажимаем на фото товара
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/411f29fe-30fb-4f4a-bd0d-def6a680efde/Untitled.png)
+![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F411f29fe-30fb-4f4a-bd0d-def6a680efde%2FUntitled.png?table=block&id=8a9a5179-bc9b-4888-8843-61965c4dfbdf&spaceId=137e2780-1203-4978-9268-578dc0751881&width=2000&userId=&cache=v2)
 
 2. Нажимаем на кнопки “+” или “-”, чтобы изменить количество заказываемых товаров
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/2f529662-1c4d-4925-8224-e31d0fecd305/Untitled.png)
+![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F2f529662-1c4d-4925-8224-e31d0fecd305%2FUntitled.png?table=block&id=ed31266f-bf9d-4998-ba42-e7da25922737&spaceId=137e2780-1203-4978-9268-578dc0751881&width=2000&userId=&cache=v2)
 
 **Ожидаемый результат**
 
 Изменение количества товара
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/6fd06265-6568-4a69-80b3-60b1b5852d23/Untitled.png)
+![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F6fd06265-6568-4a69-80b3-60b1b5852d23%2FUntitled.png?table=block&id=5be86dc2-9774-4a1a-9332-f70455d1605f&spaceId=137e2780-1203-4978-9268-578dc0751881&width=960&userId=&cache=v2)
 
 **Тест-кейс № 9.** Выбор размера товара.
 
@@ -165,17 +165,17 @@ App URL: https://tvoe.ru/
 
 1. Нажимаем на фото понравившегося товара
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/7a059057-39f7-4710-8527-3b82ff0bff64/Untitled.png)
+![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F7a059057-39f7-4710-8527-3b82ff0bff64%2FUntitled.png?table=block&id=4ad24f61-0652-4258-b280-4597a2c8c727&spaceId=137e2780-1203-4978-9268-578dc0751881&width=670&userId=&cache=v2)
 
 2. Нажимаем на кнопку с необходимым размером
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3c5ad399-9d98-42d8-a067-7d08e3b28205/Untitled.png)
+![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F3c5ad399-9d98-42d8-a067-7d08e3b28205%2FUntitled.png?table=block&id=b9c8d5e4-e68b-4b5a-9e1a-63314ea0f729&spaceId=137e2780-1203-4978-9268-578dc0751881&width=2000&userId=&cache=v2)
 
 **Ожидаемый результат**
 
 Изменение размера
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/0b09a07f-d97e-4829-8aa5-8a032fafd0b6/Untitled.png)
+![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F0b09a07f-d97e-4829-8aa5-8a032fafd0b6%2FUntitled.png?table=block&id=5efb795a-d3d1-4b18-8589-7adc72748fb2&spaceId=137e2780-1203-4978-9268-578dc0751881&width=250&userId=&cache=v2)
 
 **Тест-кейс № 10.** Проверка отображение раздела “Распродажа”.
 
@@ -183,10 +183,10 @@ App URL: https://tvoe.ru/
 
 1. Нажать на кнопку “Распродажа”
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/df3053a4-be1c-4b8b-adba-95e60003026f/Untitled.png)
+![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fdf3053a4-be1c-4b8b-adba-95e60003026f%2FUntitled.png?table=block&id=faaf372a-eac5-45dc-a545-53574d047862&spaceId=137e2780-1203-4978-9268-578dc0751881&width=2000&userId=&cache=v2)
 
 **Ожидаемый результат**
 
 Отображение товаров со скидкой
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1e147161-5026-4e64-b3bf-a567fb017ad2/Untitled.png)
+![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F1e147161-5026-4e64-b3bf-a567fb017ad2%2FUntitled.png?table=block&id=711867ba-d71a-4f8f-85d7-2bcb56a7e7b7&spaceId=137e2780-1203-4978-9268-578dc0751881&width=2000&userId=&cache=v2)
