@@ -10,6 +10,7 @@ App URL: https://tvoe.ru/
 1. Зайти на сайт [https://tvoe.ru/](https://tvoe.ru/).
 
 ![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fc1920fa4-7e76-4611-82aa-525b47da6f34%2FUntitled.png?table=block&id=f31c55ca-659f-4416-bc25-0c047d70e0a8&spaceId=137e2780-1203-4978-9268-578dc0751881&width=2000&userId=&cache=v2)
+
 2. В правом верхнем углу нажать на иконку лупы.
 
 ![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F08fe7fd5-070a-4fde-95f7-5d33d20cca4f%2FUntitled.png?table=block&id=b3062ea3-f3ab-40a8-b3f4-a54abd9f623d&spaceId=137e2780-1203-4978-9268-578dc0751881&width=1950&userId=&cache=v2)
