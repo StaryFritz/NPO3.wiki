@@ -1,0 +1,195 @@
+# 3 лаба
+
+**Тестирование сайта интернет-магазина ТВОЕ**
+
+App URL: https://tvoe.ru/
+
+**Тест-кейс № 1.** Поиск товара.
+
+**Шаги**
+
+1. Зайти на сайт [https://tvoe.ru/](https://tvoe.ru/).
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c1920fa4-7e76-4611-82aa-525b47da6f34/Untitled.png)
+
+1. В правом верхнем углу нажать на иконку лупы.
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/08fe7fd5-070a-4fde-95f7-5d33d20cca4f/Untitled.png)
+
+1. Ввести слово “Футболка” и нажмите ввод или кнопку “Найти”.
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/9224af0b-bd2b-4d19-8308-ad1d57c41c25/Untitled.png)
+
+**Ожидаемый результат**
+
+Отображение результатов поиска по запросу "Футболка". Тест пройден успешно.
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c82efe88-b298-47ae-b577-1c7b72a99802/Untitled.png)
+
+**Тест-кейс № 2.** Изменение цвета одежды.
+
+**Шаги**
+
+1. Зайти на сайт [https://tvoe.ru/](https://tvoe.ru/).
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/d4ce765e-bd9b-4f25-a79f-09cf57238d10/Untitled.png)
+
+1. Нажать на понравившуюся одежду.
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/473556ac-d323-422f-a9ed-2b8c8ffcbef8/Untitled.png)
+
+1. Нажать на фотографию с синей курткой.
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/fb29fcbc-77f9-4ad6-8c4b-023a8a3a0bc4/Untitled.png)
+
+**Ожидаемый результат**
+
+Смена цвета одежды на синий. Тест пройден успешно.
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/8bfca61a-958a-4ff0-90e8-ed97b0aa5c15/Untitled.png)
+
+**Тест-кейс № 3.** Добавление товара в корзину.
+
+**Шаги**
+
+1. Нажать на фото понравившегося вам товара.
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/606a9e6b-bd94-4d7c-a424-27993f4ea6d2/Untitled.png)
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/606a9e6b-bd94-4d7c-a424-27993f4ea6d2/Untitled.png)
+
+1. Выбрать размер и нажать кнопку “В корзину”
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c6c1925e-d806-4173-a0c1-8a2067883309/Untitled.png)
+
+1. Нажать кнопку “Оформить заказ”
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/64b7e9f7-9f78-4128-a203-71b283a60bc1/Untitled.png)
+
+**Ожидаемый результат**
+
+Товар добавлен в корзину
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3e072300-e07b-43fa-bcac-f72f10699b5a/Untitled.png)
+
+**Тест-кейс № 4.** Удаление товара из корзины.
+
+**Шаги**
+
+1. Навести курсор на иконку корзины
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e26e1dda-b953-4254-b990-edbc9a8d832e/Untitled.png)
+
+1. Нажать на крестик справа от товара
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/fc842e12-ca50-43bd-92fa-5690182c8902/Untitled.png)
+
+**Ожидаемый результат**
+
+Товар удален из корзины
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/9a5eae01-8bc1-4c67-9289-b9ae8977aa88/Untitled.png)
+
+**Тест-кейс № 5.** Очистка корзины.
+
+1. Навести курсор на иконку корзины
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/2a04f530-1156-4f37-a132-19888d384900/Untitled.png)
+
+1. Нажать на кнопку “Очистить корзину”
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b71a503a-cd5a-4638-acb2-cd2eeefc2027/Untitled.png)
+
+**Ожидаемый результат**
+
+Корзина очищена
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e86a8938-9201-4168-a616-98f64f15338e/Untitled.png)
+
+**Тест-кейс № 6.** Фильтрация товаров.
+
+**Шаги**
+
+1. Нажать на кнопку “Мужчинам”
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/60c5cd17-fcd1-41b7-b438-0029608e1d84/Untitled.png)
+
+1. Выбрать фильтры
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f6bebbf9-6aa3-419f-b3af-d70bfe71a369/Untitled.png)
+
+**Ожидаемый результат**
+
+Отображены товары соответствующие выбранным фильтрам
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1fcca1fb-6899-49e6-a9bc-70700bd6157d/Untitled.png)
+
+**Тест-кейс № 7.** Поиск ближайшего магазина.
+
+1. Пролистать вниз и нажать на кнопку “Магазины”
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/729e18bc-562e-4525-8019-56d7263d4fe5/Untitled.png)
+
+1. Нажать на кнопку “Выбрать регион” и выбрать необходимый
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/bbb8e2bc-b0d4-4ac8-9de1-c51a9d874935/Untitled.png)
+
+1. Нажать на кнопку “Выбрать город” и выбрать необходимый
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/077e0280-bd95-4c21-a00e-2be1fe2fd558/Untitled.png)
+
+**Ожидаемый результат**
+
+Отображение на карте магазина, находящегося в запрошенном месте
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/9059fd43-4a74-4f05-999d-31fcaf6bb856/Untitled.png)
+
+**Тест-кейс № 8.** Выбор количества товара.
+
+**Шаги**
+
+1. Нажимаем на фото товара
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/411f29fe-30fb-4f4a-bd0d-def6a680efde/Untitled.png)
+
+1. Нажимаем на кнопки “+” или “-”, чтобы изменить количество заказываемых товаров
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/2f529662-1c4d-4925-8224-e31d0fecd305/Untitled.png)
+
+**Ожидаемый результат**
+
+Изменение количества товара
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/6fd06265-6568-4a69-80b3-60b1b5852d23/Untitled.png)
+
+**Тест-кейс № 9.** Выбор размера товара.
+
+**Шаги**
+
+1. Нажимаем на фото понравившегося товара
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/7a059057-39f7-4710-8527-3b82ff0bff64/Untitled.png)
+
+1. Нажимаем на кнопку с необходимым размером
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3c5ad399-9d98-42d8-a067-7d08e3b28205/Untitled.png)
+
+**Ожидаемый результат**
+
+Изменение размера
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/0b09a07f-d97e-4829-8aa5-8a032fafd0b6/Untitled.png)
+
+**Тест-кейс № 10.** Проверка отображение раздела “Распродажа”.
+
+**Шаги**
+
+1. Нажать на кнопку “Распродажа”
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/df3053a4-be1c-4b8b-adba-95e60003026f/Untitled.png)
+
+**Ожидаемый результат**
+
+Отображение товаров со скидкой
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1e147161-5026-4e64-b3bf-a567fb017ad2/Untitled.png)
