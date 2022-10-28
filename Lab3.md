@@ -3,28 +3,25 @@
 **Тестирование сайта интернет-магазина ТВОЕ**
 
 App URL: https://tvoe.ru/
-![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F1e147161-5026-4e64-b3bf-a567fb017ad2%2FUntitled.png?table=block&id=711867ba-d71a-4f8f-85d7-2bcb56a7e7b7&spaceId=137e2780-1203-4978-9268-578dc0751881&width=2000&userId=&cache=v2)
 **Тест-кейс № 1.** Поиск товара.
 
 **Шаги**
 
 1. Зайти на сайт [https://tvoe.ru/](https://tvoe.ru/).
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c1920fa4-7e76-4611-82aa-525b47da6f34/Untitled.png)
-
+![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fc1920fa4-7e76-4611-82aa-525b47da6f34%2FUntitled.png?table=block&id=f31c55ca-659f-4416-bc25-0c047d70e0a8&spaceId=137e2780-1203-4978-9268-578dc0751881&width=2000&userId=&cache=v2)
 1. В правом верхнем углу нажать на иконку лупы.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/08fe7fd5-070a-4fde-95f7-5d33d20cca4f/Untitled.png)
-
+![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F08fe7fd5-070a-4fde-95f7-5d33d20cca4f%2FUntitled.png?table=block&id=b3062ea3-f3ab-40a8-b3f4-a54abd9f623d&spaceId=137e2780-1203-4978-9268-578dc0751881&width=1950&userId=&cache=v2)
 1. Ввести слово “Футболка” и нажмите ввод или кнопку “Найти”.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/9224af0b-bd2b-4d19-8308-ad1d57c41c25/Untitled.png)
+![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F9224af0b-bd2b-4d19-8308-ad1d57c41c25%2FUntitled.png?table=block&id=cec089e7-d829-4d3f-ad15-1899d681b93f&spaceId=137e2780-1203-4978-9268-578dc0751881&width=1950&userId=&cache=v2)
 
 **Ожидаемый результат**
 
 Отображение результатов поиска по запросу "Футболка". Тест пройден успешно.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c82efe88-b298-47ae-b577-1c7b72a99802/Untitled.png)
+![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fc82efe88-b298-47ae-b577-1c7b72a99802%2FUntitled.png?table=block&id=7b17d3e1-5fd9-43a0-93c9-2ee63f6654fd&spaceId=137e2780-1203-4978-9268-578dc0751881&width=1950&userId=&cache=v2)
 
 **Тест-кейс № 2.** Изменение цвета одежды.
 
@@ -32,7 +29,7 @@ App URL: https://tvoe.ru/
 
 1. Зайти на сайт [https://tvoe.ru/](https://tvoe.ru/).
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/d4ce765e-bd9b-4f25-a79f-09cf57238d10/Untitled.png)
+![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fd4ce765e-bd9b-4f25-a79f-09cf57238d10%2FUntitled.png?table=block&id=54bb76b5-9718-45db-b062-f4dbb50ab37b&spaceId=137e2780-1203-4978-9268-578dc0751881&width=1950&userId=&cache=v2)
 
 1. Нажать на понравившуюся одежду.
 
@@ -40,13 +37,13 @@ App URL: https://tvoe.ru/
 
 1. Нажать на фотографию с синей курткой.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/fb29fcbc-77f9-4ad6-8c4b-023a8a3a0bc4/Untitled.png)
+![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Ffb29fcbc-77f9-4ad6-8c4b-023a8a3a0bc4%2FUntitled.png?table=block&id=f67b4886-d1f7-4865-a231-5ba9cb50ab17&spaceId=137e2780-1203-4978-9268-578dc0751881&width=1950&userId=&cache=v2)
 
 **Ожидаемый результат**
 
 Смена цвета одежды на синий. Тест пройден успешно.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/8bfca61a-958a-4ff0-90e8-ed97b0aa5c15/Untitled.png)
+![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F8bfca61a-958a-4ff0-90e8-ed97b0aa5c15%2FUntitled.png?table=block&id=8478235a-90c8-40e4-bed5-25a27ba1ff97&spaceId=137e2780-1203-4978-9268-578dc0751881&width=1950&userId=&cache=v2)
 
 **Тест-кейс № 3.** Добавление товара в корзину.
 
