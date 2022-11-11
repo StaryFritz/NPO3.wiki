@@ -177,16 +177,20 @@ App URL: https://tvoe.ru/
 
 ![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F0b09a07f-d97e-4829-8aa5-8a032fafd0b6%2FUntitled.png?table=block&id=5efb795a-d3d1-4b18-8589-7adc72748fb2&spaceId=137e2780-1203-4978-9268-578dc0751881&width=250&userId=&cache=v2)
 
-**Тест-кейс № 10.** Проверка отображение раздела “Распродажа”.
+**Тест-кейс № 10.** Проверка невозможности выполнения поиска несуществующего товара.
 
 **Шаги**
 
-1. Нажать на кнопку “Распродажа”
+1. В правом верхнем углу нажать на иконку лупы.
 
-![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fdf3053a4-be1c-4b8b-adba-95e60003026f%2FUntitled.png?table=block&id=faaf372a-eac5-45dc-a545-53574d047862&spaceId=137e2780-1203-4978-9268-578dc0751881&width=2000&userId=&cache=v2)
+![](https://camo.githubusercontent.com/2587aa352c3e4c5d6a80a3071b433b7096b32845c5acdbdc2552fdbca1274e1d/68747470733a2f2f737472697065642d706172656e742d6561652e6e6f74696f6e2e736974652f696d6167652f687474707325334125324625324673332d75732d776573742d322e616d617a6f6e6177732e636f6d2532467365637572652e6e6f74696f6e2d7374617469632e636f6d25324630386665376664352d303730612d346664652d393566372d356433336432306363613466253246556e7469746c65642e706e673f7461626c653d626c6f636b2669643d62333036326561332d663361622d343061382d623366342d61353461626439663632336426737061636549643d31333765323738302d313230332d343937382d393236382d3537386463303735313838312677696474683d31393530267573657249643d2663616368653d7632)
+
+2. Ввести произвольную строку и нажать найти
+
+![](https://user-images.githubusercontent.com/53791902/201311981-28dd7fa3-57f8-44a4-9906-7d87db84d6fe.png)
 
 **Ожидаемый результат**
 
-Отображение товаров со скидкой
+Отображение сообщения о том, что результатов по данному запросу не найдено.
 
-![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F1e147161-5026-4e64-b3bf-a567fb017ad2%2FUntitled.png?table=block&id=711867ba-d71a-4f8f-85d7-2bcb56a7e7b7&spaceId=137e2780-1203-4978-9268-578dc0751881&width=2000&userId=&cache=v2)
+![](https://user-images.githubusercontent.com/53791902/201312177-2922cf1d-c752-42e7-bee4-53b7e9eb88fb.png)
