@@ -103,7 +103,7 @@ App URL: https://tvoe.ru/
 
 ![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fe86a8938-9201-4168-a616-98f64f15338e%2FUntitled.png?table=block&id=b6f19a96-3559-4200-9e60-8261dd5def62&spaceId=137e2780-1203-4978-9268-578dc0751881&width=1400&userId=&cache=v2)
 
-**Тест-кейс № 6.** Фильтрация товаров.
+**Тест-кейс № 6.** Фильтрация товаров(мин/макс цена).
 
 **Шаги**
 
@@ -111,15 +111,15 @@ App URL: https://tvoe.ru/
 
 ![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F60c5cd17-fcd1-41b7-b438-0029608e1d84%2FUntitled.png?table=block&id=02cf6382-d79a-451d-bac7-8419902f7452&spaceId=137e2780-1203-4978-9268-578dc0751881&width=2000&userId=&cache=v2)
 
-2. Выбрать фильтры
+2. Поставить нуль как значение минимальной и максимальной цены товаров.
 
-![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Ff6bebbf9-6aa3-419f-b3af-d70bfe71a369%2FUntitled.png?table=block&id=72ee705c-6735-4520-a899-b1af7e950d10&spaceId=137e2780-1203-4978-9268-578dc0751881&width=1980&userId=&cache=v2)
+![](https://user-images.githubusercontent.com/53791902/201310714-ff69f1cd-7913-44d8-aae9-e031d7ecd90c.png)
 
 **Ожидаемый результат**
 
-Отображены товары соответствующие выбранным фильтрам
+Отображение сообщения о том, что подходящих результатов не найдено.
 
-![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F1fcca1fb-6899-49e6-a9bc-70700bd6157d%2FUntitled.png?table=block&id=d5c774bd-9dd1-433a-a6b3-87f197a98392&spaceId=137e2780-1203-4978-9268-578dc0751881&width=2000&userId=&cache=v2)
+![](https://user-images.githubusercontent.com/53791902/201310981-edbc2b83-e83a-45d5-9747-fa20affdcb24.png)
 
 **Тест-кейс № 7.** Поиск ближайшего магазина.
 
@@ -163,7 +163,7 @@ App URL: https://tvoe.ru/
 
 **Шаги**
 
-1. Нажимаем на фото понравившегося товара
+1. Нажимаем на фото товара
 
 ![](https://striped-parent-eae.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F7a059057-39f7-4710-8527-3b82ff0bff64%2FUntitled.png?table=block&id=4ad24f61-0652-4258-b280-4597a2c8c727&spaceId=137e2780-1203-4978-9268-578dc0751881&width=670&userId=&cache=v2)
 
